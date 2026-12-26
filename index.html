@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>作品集 · [你的名字]</title>
+<title>Wentao Ou · 作品集</title>
 <style>
   :root {
     --ink: #1a2233;
@@ -73,57 +73,39 @@
   }
 
   .card .thumb {
-    background: linear-gradient(135deg, #eef2ff 0%, #dfe7ff 100%);
+    background: linear-gradient(135deg, #eef2ff 0%, #dbe4ff 100%);
     display: flex;
     align-items: center;
     justify-content: center;
     min-height: 180px;
-    color: #8d9bc4;
-    font-size: 13px;
-    letter-spacing: 1px;
-    text-align: center;
-    padding: 16px;
+    position: relative;
+    overflow: hidden;
+  }
+  .card .thumb::after {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 1px solid rgba(47, 92, 255, 0.16);
+    right: -60px;
+    bottom: -80px;
+  }
+  .card .thumb .num {
+    font-size: 56px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: rgba(47, 92, 255, 0.22);
+    font-variant-numeric: tabular-nums;
   }
   .card .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-  .card .body { padding: 24px 26px; }
-  .card h3 { font-size: 19px; font-weight: 650; margin-bottom: 8px; }
+  .card .body { padding: 26px 28px; }
+  .card h3 { font-size: 19px; font-weight: 650; margin-bottom: 10px; }
   .card .desc {
     font-size: 15px;
     color: var(--ink-soft);
-    margin-bottom: 14px;
   }
-  .card .role {
-    font-size: 14px;
-    color: var(--ink);
-    background: var(--accent-soft);
-    border-left: 3px solid var(--accent);
-    padding: 10px 14px;
-    border-radius: 0 8px 8px 0;
-    margin-bottom: 18px;
-  }
-  .card .role b { font-weight: 600; }
-
-  .btns { display: flex; gap: 10px; flex-wrap: wrap; }
-  .btn {
-    display: inline-block;
-    font-size: 14px;
-    font-weight: 500;
-    padding: 8px 18px;
-    border-radius: 8px;
-    text-decoration: none;
-    border: 1px solid var(--line);
-    color: var(--ink);
-    background: #fff;
-    transition: all 0.15s ease;
-  }
-  .btn:hover { border-color: var(--accent); color: var(--accent); }
-  .btn.primary {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: #fff;
-  }
-  .btn.primary:hover { background: #2449d8; }
 
   footer {
     margin-top: 64px;
@@ -145,7 +127,8 @@
     header { margin-bottom: 40px; }
     .card { grid-template-columns: 1fr; }
     .card .thumb { min-height: 140px; }
-    .card .body { padding: 20px; }
+    .card .thumb .num { font-size: 44px; }
+    .card .body { padding: 22px 20px 26px; }
   }
 </style>
 </head>
@@ -153,7 +136,7 @@
 <div class="wrap">
 
   <header>
-    <h1>[你的名字]</h1>
+    <h1>Wentao Ou</h1>
     <div class="meta">
       <span>智能制造工程技术 · 大一</span>
       <span>方向：机器人 / 嵌入式</span>
@@ -167,52 +150,34 @@
 
   <div class="cards">
 
-    <!-- 卡片 1 -->
     <article class="card">
-      <div class="thumb">截图位置<br>images/p1.jpg</div>
+      <div class="thumb"><span class="num">01</span></div>
       <div class="body">
         <h3>金相技能大赛备赛资料库</h3>
         <p class="desc">把试样从切割到显微拍摄的全过程按时间留档，让每道工序都有据可查。</p>
-        <div class="role"><b>我负责的部分：</b>[待填，用动词开头，写具体做了什么，有数字就写数字]</div>
-        <div class="btns">
-          <a class="btn primary" href="#">演示</a>
-          <a class="btn" href="#">代码</a>
-        </div>
       </div>
     </article>
 
-    <!-- 卡片 2 -->
     <article class="card">
-      <div class="thumb">截图位置<br>images/p2.jpg</div>
+      <div class="thumb"><span class="num">02</span></div>
       <div class="body">
         <h3>物理例题讲解动画</h3>
         <p class="desc">把一道圆锥摆受力分析题做成 40 秒动画，逐帧核对位移和角度。</p>
-        <div class="role"><b>我负责的部分：</b>[待填，例如：独立完成分镜与代码，逐帧抽检 6 处错误并返修]</div>
-        <div class="btns">
-          <a class="btn primary" href="#">演示</a>
-          <a class="btn" href="#">代码</a>
-        </div>
       </div>
     </article>
 
-    <!-- 卡片 3 -->
     <article class="card">
-      <div class="thumb">截图位置<br>images/p3.jpg</div>
+      <div class="thumb"><span class="num">03</span></div>
       <div class="body">
         <h3>表单自动化测试技能包</h3>
         <p class="desc">给网页表单写一套自动检查，改版后一键跑完，不用手工点一遍。</p>
-        <div class="role"><b>我负责的部分：</b>[待填，例如：设计 25 条断言，覆盖提交、校验、跳转三类场景]</div>
-        <div class="btns">
-          <a class="btn primary" href="#">演示</a>
-          <a class="btn" href="#">代码</a>
-        </div>
       </div>
     </article>
 
   </div>
 
   <footer>
-    <div>联系方式：<a href="mailto:[你的邮箱]">[你的邮箱]</a></div>
+    <div>GitHub：<a href="https://github.com/wentao-dev76">github.com/wentao-dev76</a></div>
     <div>2026</div>
   </footer>
 
